@@ -1,6 +1,6 @@
 ## Starting Practice
 
-**As I mentioned, I've started to practice and revise html codes and tags in 2 days past. **
+**As I mentioned, I've started to practice and revise html codes and tags in 2 days past.**
 
 ### Day 1 => 6/6/2018
 Added the branch and start the first practice, It's about collect HTML tags and add description to it for future usage.
