@@ -10,3 +10,6 @@ Complete the tags collection and finish the first practice, then start the secon
 
 ## Day 3 => 8/6/2018
 Finishing the second practice template and start the third practice template.
+
+## Day 4 - 7 => 8-12/6/2018
+Changing the resources.
