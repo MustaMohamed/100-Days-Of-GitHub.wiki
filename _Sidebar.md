@@ -1,3 +1,3 @@
 - **[Home](https://github.com/MustaMohamed/100-Days-Of-GitHub/wiki)**
 - **[HTML/CSS Branch](https://github.com/MustaMohamed/100-Days-Of-GitHub/wiki/HTML-Practice-Branch)**
-    - **[Book](https://github.com/MustaMohamed/100-Days-Of-GitHub/wiki/--1.-HTML-and-CSS-design-and-build-websites)**
+    - **[Book](https://github.com/MustaMohamed/100-Days-Of-GitHub/wiki/1.-HTML-and-CSS-design-and-build-websites)**
